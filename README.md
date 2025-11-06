@@ -1,4 +1,4 @@
-# Automated Testing Framework (Selenium + TestNG + Maven)
+# Web Automation Framework(Selenium + TestNG + Maven)
 
 A clean, reusable **Web UI automation framework** featuring Page Object Model (POM), TestNG suites,
 Maven build, WebDriverManager, and Jenkins pipeline. Easy to import in **Eclipse**.
